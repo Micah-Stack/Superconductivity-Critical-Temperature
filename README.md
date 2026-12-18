@@ -81,7 +81,7 @@ Histogram-Based Gradient Boosting achieved the strongest overall predictive perf
 
 **Note:**
 
-Random State was not used in this analysis so results may vary slightly from the notebook and the poster.
+Random State was not used in this analysis, which follows that the results may vary slightly from the notebook and the poster.
 
 ### Feature Importance
 
