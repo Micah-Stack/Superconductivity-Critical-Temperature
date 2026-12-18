@@ -61,7 +61,7 @@ Final model performance was also evaluated using a held-out test set.
 
 Histogram-Based Gradient Boosting achieved the strongest overall predictive performance.
 
-**Saved cross-validation results:**
+**Saved cross-validation results for Histogram Based Gradient Boosting:**
 
 | Metric | Result |
 |---|---:|
@@ -78,6 +78,10 @@ Histogram-Based Gradient Boosting achieved the strongest overall predictive perf
 | Decision Tree (pruned) | 11.30 K |
 | Random Forest | 10.13 K |
 | Histogram Gradient Boosting | 9.09 K |
+
+**Note:**
+
+Random State was not used in this analysis so results may vary slightly from the notebook and the poster.
 
 ### Feature Importance
 
