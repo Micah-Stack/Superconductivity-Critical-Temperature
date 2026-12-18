@@ -71,4 +71,4 @@ Micah Stack at Baldwin Wallace University.
 
 Hamidieh, Kam. “A data-driven statistical model for predicting the critical temperature of a superconductor.” Computational Materials Science (2018): n. pag.
 Hamidieh, K. (2018). Superconductivty Data [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C53P47
-<img width="2690" height="159" alt="image" src="https://github.com/user-attachments/assets/24089bf2-bce3-4f6b-adf4-4c5ac41cf477" />
+
