@@ -61,7 +61,7 @@ Final model performance was also evaluated using a held-out test set.
 
 Histogram-Based Gradient Boosting achieved the strongest overall predictive performance.
 
-**Saved cross-validation results for Histogram Based Gradient Boosting:**
+**Saved Cross-Validation Results for Histogram Based Gradient Boosting:**
 
 | Metric | Result |
 |---|---:|
@@ -70,7 +70,7 @@ Histogram-Based Gradient Boosting achieved the strongest overall predictive perf
 | R² | 0.92 |
 | RMSE Standard Deviation | 0.49 |
 
-**Held-out test performance:**
+**Held-Out Test Performance for Each Model:**
 
 | Model | Test RMSE |
 |---|---:|
